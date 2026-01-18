@@ -1,0 +1,44 @@
+[
+  {
+    "id": "faqs-1",
+    "text": "# FAQs\n\n## Shipping\n- Standard shipping: 3-5 business days after the order is processed.\n- Express shipping: 1-2 business days after the order is processed.\n- Orders are processed within 1-2 business days, Monday to Friday.\n\n## Returns\n- Returns are accepted within 30 days of delivery for unused items in original packaging.\n- Customers cover return shipping unless the item arrived damaged or incorrect.\n\n## Refunds\n- Refunds are issued to the original payment method after the return is received and inspected.\n- Refunds typically appear within 5-7 business days after approval.\n\n## Payments\n- We accept Visa, Mastercard, Amex, and PayPal.\n- Gift cards can be used at checkout.\n\n## Order Tracking\n- Tracking links are sent by email once the order ships.\n- If you do not have a tracking link yet, t",
+    "metadata": {
+      "source": "faqs.md"
+    }
+  },
+  {
+    "id": "faqs-2",
+    "text": "## Order Tracking\n- Tracking links are sent by email once the order ships.\n- If you do not have a tracking link yet, the order may still be processing.",
+    "metadata": {
+      "source": "faqs.md"
+    }
+  },
+  {
+    "id": "policies-1",
+    "text": "# Store Policies\n\n## Shipping Policy\nWe ship orders Monday through Friday. Orders placed on weekends or holidays ship the next business day.\n\n## Return Policy\nItems can be returned within 30 days of delivery if they are unused and in original packaging. Final sale items are not eligible for return.\n\n## Refund Policy\nApproved refunds are processed to the original payment method. Refund processing may take 5-7 business days depending on the bank.\n\n## Exchanges\nWe do not offer direct exchanges. Please place a new order and return the original item if eligible.",
+    "metadata": {
+      "source": "policies.md"
+    }
+  },
+  {
+    "id": "products-1-1",
+    "text": "name: Nimbus Trail Sneakers\nprice: 89.00 USD\navailability: in stock\nvariants: [\"Black / 8\", \"Black / 9\", \"Sand / 8\"]\ndescription: Lightweight trail sneaker with breathable mesh and grippy outsole.",
+    "metadata": {
+      "source": "products.json"
+    }
+  },
+  {
+    "id": "products-2-1",
+    "text": "name: Aurora Everyday Tote\nprice: 59.00 USD\navailability: low stock\nvariants: [\"Olive\", \"Clay\", \"Ink\"]\ndescription: Structured canvas tote with interior laptop sleeve and zip pocket.",
+    "metadata": {
+      "source": "products.json"
+    }
+  },
+  {
+    "id": "products-3-1",
+    "text": "name: Meridian Ceramic Mug\nprice: 24.00 USD\navailability: in stock\nvariants: [\"Matte White\", \"Slate\", \"Cobalt\"]\ndescription: 12 oz ceramic mug with hand-glazed finish.",
+    "metadata": {
+      "source": "products.json"
+    }
+  }
+]

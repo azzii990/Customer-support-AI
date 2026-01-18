@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Support Widget Demo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="widget.css" />
+    <style>
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: "Space Grotesk", sans-serif;
+        background: radial-gradient(circle at top, #ffe6c7 0%, #f9f2e8 50%, #fffaf4 100%);
+        color: #1b1b1b;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+
+      .demo {
+        max-width: 520px;
+        background: rgba(255, 255, 255, 0.8);
+        padding: 28px 32px;
+        border-radius: 20px;
+        box-shadow: 0 20px 40px rgba(17, 17, 17, 0.12);
+      }
+
+      .demo h1 {
+        margin: 0 0 10px 0;
+        font-size: 26px;
+      }
+
+      .demo p {
+        margin: 0;
+        line-height: 1.6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="demo">
+      <h1>Store Support Widget</h1>
+      <p>
+        This is a demo page for the embeddable support widget. Click the chat button in the
+        lower-right corner to try it.
+      </p>
+    </div>
+
+    <script>
+      window.SUPPORT_CHAT_CONFIG = {
+        apiBase: "http://localhost:8000",
+      };
+    </script>
+    <script src="widget.js"></script>
+  </body>
+</html>

@@ -1,0 +1,35 @@
+[
+  {
+    "name": "Nimbus Trail Sneakers",
+    "price": "89.00 USD",
+    "availability": "in stock",
+    "variants": [
+      "Black / 8",
+      "Black / 9",
+      "Sand / 8"
+    ],
+    "description": "Lightweight trail sneaker with breathable mesh and grippy outsole."
+  },
+  {
+    "name": "Aurora Everyday Tote",
+    "price": "59.00 USD",
+    "availability": "low stock",
+    "variants": [
+      "Olive",
+      "Clay",
+      "Ink"
+    ],
+    "description": "Structured canvas tote with interior laptop sleeve and zip pocket."
+  },
+  {
+    "name": "Meridian Ceramic Mug",
+    "price": "24.00 USD",
+    "availability": "in stock",
+    "variants": [
+      "Matte White",
+      "Slate",
+      "Cobalt"
+    ],
+    "description": "12 oz ceramic mug with hand-glazed finish."
+  }
+]
